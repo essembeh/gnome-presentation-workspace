@@ -8,7 +8,7 @@
 that completes extended mode and makes it feel like GNOME projects a single workspace.*
 
 [![build](https://github.com/essembeh/gnome-presentation-workspace/actions/workflows/build.yml/badge.svg)](https://github.com/essembeh/gnome-presentation-workspace/actions/workflows/build.yml)
-[![GNOME Shell 50](https://img.shields.io/badge/GNOME%20Shell-50-4A86CF?logo=gnome&logoColor=white)](https://release.gnome.org/)
+[![GNOME Shell 50 | 51](https://img.shields.io/badge/GNOME%20Shell-50%20%7C%2051-4A86CF?logo=gnome&logoColor=white)](https://release.gnome.org/)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 </div>
@@ -164,7 +164,7 @@ Small code, few settings: see [the spec](docs/specs/features.md) (in French) —
 
 | Setting                                       | Expected                                    |
 | --------------------------------------------- | ------------------------------------------- |
-| GNOME Shell                                   | 50                                          |
+| GNOME Shell                                   | 50, 51                                      |
 | Settings › Displays › Multiple Displays       | **Join** (extended), not Mirror             |
 | Settings › Displays › Primary Display         | your **private** screen                     |
 | `org.gnome.mutter workspaces-only-on-primary` | `true` (the default)                        |

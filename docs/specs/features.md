@@ -8,7 +8,7 @@ gestion intelligente du curseur et des fenêtres rend l'usage aussi fluide que p
 
 - **Statut** : draft
 - **Date** : 2026-11-09
-- **Cible** : GNOME Shell 50 (NixOS)
+- **Cible** : GNOME Shell 50 et 51 (NixOS)
 
 > Cette spec est rédigée et itérée **en français**. Le reste du dépôt (code,
 > commentaires, commits, README) est **en anglais**.

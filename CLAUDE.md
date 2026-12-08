@@ -8,7 +8,7 @@ opens the preferences; while the mode is on, a top bar button shows a red "Mirro
 workspace 1 and a green "Private" on the others, with a menu for the picture-in-picture
 and the preferences.
 
-GNOME **50** (NixOS stable), pure GJS/ESM, **no build step**. Shipped code lives in
+GNOME **50 and 51** (NixOS), pure GJS/ESM, **no build step**. Shipped code lives in
 `src/`, dev helpers in `tests/`.
 
 **`docs/specs/features.md` is the source of truth.** Any behavior change must be
@@ -106,9 +106,13 @@ gresource extract "$(ls "$d"/lib/gnome-shell/libshell-*.so | head -1)" \
   `cachedWindows`.
 - `workspace.js`: `Workspace._isMyWindow`, `metaWorkspace`, `monitorIndex`.
 - `layout.js`: `PressureBarrier`, `hotCorners`, `setBarrierSize`, `panelBox`.
-- `quickSettings.js`: `SystemIndicator`, `QuickMenuToggle`, `addExternalIndicator`.
+- `quickSettings.js`: `SystemIndicator`, `QuickMenuToggle`, `setHeader`.
 - `panel.js`, `panelMenu.js`, `popupMenu.js`: `addToStatusArea` with the right box,
-  `PanelMenu.Button`, `PopupSwitchMenuItem` and its `toggled` signal, `setToggleState`.
+  `quickSettings.addExternalIndicator`, `PanelMenu.Button`, `PopupSwitchMenuItem` and
+  its `toggled` signal, `setToggleState`.
+- Clutter event signals used by `pip.js` (`button-press-event`, `motion-event`,
+  `button-release-event`): GNOME 51 started replacing them with actions and binding
+  pools in its own code.
 
 **2. Run `just check`, then `just install`**, and ask Seb to log out and back in.
 
