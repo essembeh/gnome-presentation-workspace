@@ -106,7 +106,8 @@ gresource extract "$(ls "$d"/lib/gnome-shell/libshell-*.so | head -1)" \
   `cachedWindows`.
 - `workspace.js`: `Workspace._isMyWindow`, `metaWorkspace`, `monitorIndex`.
 - `layout.js`: `PressureBarrier`, `hotCorners`, `setBarrierSize`, `panelBox`.
-- `quickSettings.js`: `SystemIndicator`, `QuickMenuToggle`, `setHeader`.
+- `quickSettings.js`: `SystemIndicator`, `QuickMenuToggle` and its `_menuButton` (its
+  `reactive` bound to the toggle's), `setHeader`.
 - `panel.js`, `panelMenu.js`, `popupMenu.js`: `addToStatusArea` with the right box,
   `quickSettings.addExternalIndicator`, `PanelMenu.Button`, `PopupSwitchMenuItem` and
   its `toggled` signal, `setToggleState`.

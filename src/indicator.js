@@ -36,6 +36,8 @@ class PresentationToggle extends QuickSettings.QuickMenuToggle {
         // Greyed out and not clickable without a secondary screen; the arrow and its
         // Preferences entry stay usable.
         this.reactive = available;
+        // QuickMenuToggle binds its arrow's reactive to its own: undo it for the arrow.
+        this._menuButton.reactive = true;
         if (available)
             this.remove_style_pseudo_class('insensitive');
         else

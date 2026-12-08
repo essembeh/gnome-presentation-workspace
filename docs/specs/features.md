@@ -114,7 +114,8 @@ corrige pas.
   un texte plus petit que les autres boutons.
   - Clic sur le bouton : allume ou éteint le mode. Grisé sans écran secondaire, avec
     « No secondary screen » en sous-titre.
-  - Sa flèche ouvre un sous-menu avec un en-tête et l'entrée **Preferences**.
+  - Sa flèche ouvre un sous-menu avec un en-tête et l'entrée **Preferences**, y
+    compris quand le bouton est grisé.
 
   ```text
   ┌───────────────────────┐
